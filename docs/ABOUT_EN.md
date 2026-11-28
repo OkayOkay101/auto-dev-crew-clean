@@ -2,7 +2,7 @@
 
 This document explains what the program does, how it works, where AI is used (both to build it and at runtime), and which parts of the GUI are still incomplete. Installation steps and commands are in the [README](../README.md). Requirements are in [REQUIREMENTS.md](../REQUIREMENTS.md), which is an early draft (see [the index](README_EN.md)).
 
-> Status: **experimental project, not production-ready.** The repository is private.
+> Status: **experimental project, not production-ready.** The repository is public.
 
 ---
 
