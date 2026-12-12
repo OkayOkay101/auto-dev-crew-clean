@@ -23,13 +23,13 @@ Research done, no files written. Comparison:
 - Repo description and topics set. Not verified: upload flow in the exe; guide screenshots.
 
 ## Files
-- C:\Users\Smart\Documents\DATAelectricWORKs (README*, docs\USER_GUIDE_*, packaging\, tests\test_launcher.py)
+- C:\Users\Smart\Documents\projects\data-electric-works (README*, docs\USER_GUIDE_*, packaging\, tests\test_launcher.py)
 - Router skill: C:\Users\Smart\.claude\skills\library-router-plugin\skills\router\SKILL.md
 - Catalog checkout: C:\Users\Smart\Documents\ChatGPT\test (scripts\sync_local_skills.py)
 
 ## How to check
 restart: read this file, then write the design doc. Do not build before approval.
-- cd C:\Users\Smart\Documents\DATAelectricWORKs; python -m unittest discover -s tests -p "test_*.py" (expect 203 tests, 1 skipped)
+- cd C:\Users\Smart\Documents\projects\data-electric-works; python -m unittest discover -s tests -p "test_*.py" (expect 203 tests, 1 skipped)
 - gh release view v1.0.0 -R OkayOkay101/DATAelectricWORKs
 
 ## Decisions

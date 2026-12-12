@@ -1,7 +1,7 @@
 # STATE: auto-dev-crew-clean
 
 ID: B
-Updated 2026-11-25. Folder: `C:\Users\Smart\Documents\auto-dev-crew-clean`. Git remote `origin` = https://github.com/OkayOkay101/auto-dev-crew-clean (private). Default branch `master`; `chore/remove-dead-features` is merged into it.
+Updated 2026-11-25. Folder: `C:\Users\Smart\Documents\archive\auto-dev-crew-clean`. Git remote `origin` = https://github.com/OkayOkay101/auto-dev-crew-clean (private). Default branch `master`; `chore/remove-dead-features` is merged into it.
 
 ## Goal
 Auto Dev Crew: local GUI (`auto_dev_crew/gui.py`) + runner. Thai and English UI (Thai default).
@@ -22,7 +22,7 @@ Auto Dev Crew: local GUI (`auto_dev_crew/gui.py`) + runner. Thai and English UI 
 ## In progress
 - Task: github-docs pass on this repo (user approved outline 2026-11-18: pairs NAME_EN/NAME_TH, whole set in one round, release notes skipped). Done in working tree; not committed.
 - Next step: user decides commit branch and PR (not done). Then B10 native-speaker review, B11 sentence-by-sentence sync.
-- Files: `C:\Users\Smart\Documents\auto-dev-crew-clean\README.md`, `...\README_TH.md`, `...\docs\ABOUT.md`
+- Files: `C:\Users\Smart\Documents\archive\auto-dev-crew-clean\README.md`, `...\README_TH.md`, `...\docs\ABOUT.md`
 - Watch out (2026-11-18, after rename): README pair passes check_bilingual. Pairs are `NAME_EN.md` / `NAME_TH.md` in `docs/`; anchors differ by language, so per-page check_bilingual flags anchor text (checker limitation). Not committed yet.
 
 ## Done (verified)
